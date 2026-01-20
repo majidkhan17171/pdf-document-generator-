@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Downloader</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div >
+      <ul>
+        <li><a href="">version</a></li>
+        <li><a href="">contact me</a></li>
+        <a id="logo" href="#logo">TEXT EDITOR</a>
+      </ul>
+      
+    </div>
+    <div id="editor-box">
+
+      <div id="editor" contenteditable="true" placeholder="Type here...">Type here...</div>
+    </div>
+      <div class="editButtons">
+         <button type="button" onclick="toggleFormat('bold')" id="btn-bold">
+        Bold
+      </button>
+      <button type="button" onclick="toggleFormat('italic')" id="btn-italic">
+        Italic
+      </button>
+      <button
+        type="button"
+        onclick="toggleFormat('underline')"
+        id="btn-underline"
+      >
+        Underline
+      </button>
+      <button type="button" onclick="clearEditor()">Clear</button>
+      <!-- <button type="button" onclick="downloadPDF()">Download PDF</button> -->
+      </div>
+      <div class="pdf">
+        <button id="download" onclick="downloadPDF()">Download PDF</button>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</html>

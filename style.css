@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #c7e4ff;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #180e50;
+}
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  font-size: large;
+  padding: 15px 16px;
+  text-decoration: none;
+}
+ul li a:hover {
+  background-color: yellow;
+  color: red;
+}
+#logo {
+  float: left;
+  display: block;
+  color: white;
+  font-size: large;
+  font-weight: bolder;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+#editor-box {
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+}
+#editor {
+  display: flex;
+  flex-wrap: wrap;
+  height: 400px;
+  width: 1300px;
+  border-radius: 4px;
+  margin-top: 40px;
+  font-size: xx-large;
+  background-color: white;
+}
+
+.editButtons {
+  margin-top: 20px;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.editButtons button {
+  background-color: #57aeff;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border-color: #57aeff;
+  color: #180e50;
+  font-weight: bolder;
+}
+.editButtons button:hover {
+  background-color: #180e50;
+  border-color: #180e50;
+  color: #57aeff;
+  cursor: pointer;
+}
+#clearNow {
+  background-color: red;
+  border-color: red;
+}
+.pdf {
+  margin-top: 5px;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.pdf button {
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border-color: #57aeff;
+  color: #180e50;
+  font-weight: bolder;
+}
+.pdf button:hover {
+  background-color: #180e50;
+  border-color: #180e50;
+  color: #57aeff;
+  cursor: pointer;
+}
+/* mobiel layout */
+.editButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.editButtons button {
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  flex: 1 1 auto;
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+  .editButtons button {
+    flex: 1 1 48%;
+    font-size: 13px;
+    padding: 10px;
+  }
+}
